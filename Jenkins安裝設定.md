@@ -1,6 +1,6 @@
-# Jenkins安裝設定
 # 環境：
 * Windows Server 2012R2
+# 工具：
 * Jenkins 2.98
 
 # 步驟：
