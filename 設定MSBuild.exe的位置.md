@@ -10,7 +10,6 @@
 * 設定MSBuild.exe位置 
 
 
-
 ## 安裝Jenkins MSBuild Plugin 
 * 點選管理Jenkins，管理外掛程式
 ![](https://github.com/BryanYu/BryanArchitecture/blob/master/JenkinsSetUp/Jenkins-msbuild01.jpg)
@@ -23,7 +22,7 @@
 ![](https://github.com/BryanYu/BryanArchitecture/blob/master/JenkinsSetUp/Jenkins-msbuild03.jpg)
 * 設定MSbuild.exe相關資訊
  1. 名稱
- 2. 路徑位置(在Jenkins上的MSBuild.exe的路徑位置)
+ 2. 路徑位置(在Jenkins上的MSBuild.exe的路徑位置：%ProgramFiles(x86)%/Microsoft Visual Studio/2017/Community/MSBuild/15.0/Bin/MSBuild.exe)
  3. 預設參數
 ![](https://github.com/BryanYu/BryanArchitecture/blob/master/JenkinsSetUp/Jenkins-msbuild04.jpg)
 
