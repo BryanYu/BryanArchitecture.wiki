@@ -5,7 +5,7 @@
 * Visual Studio 2017 Community 
 
 # 步驟：
-* [下載與安裝Jenkins(Windows版)](https://www.visualstudio.com/zh-hant/downloads/)
+* [下載與安裝Visual Studio 2017 Community](https://www.visualstudio.com/zh-hant/downloads/)
 * 安裝Jenkins MSBuild Plugin 
 * 設定MSBuild.exe位置 
 
