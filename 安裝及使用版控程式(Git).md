@@ -1,5 +1,5 @@
 # 環境：
-* Window Server 
+* Window Server 2.98
 
 # 工具：
 * Git for windows 
