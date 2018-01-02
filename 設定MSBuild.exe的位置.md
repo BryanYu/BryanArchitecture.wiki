@@ -1,7 +1,8 @@
 # 環境：
-* Window Server 
+* Windows Server 2016
 
 # 工具：
+* Jenkins 2.98
 * Visual Studio 2017 Community 
 
 # 步驟：
