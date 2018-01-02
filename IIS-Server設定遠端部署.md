@@ -41,7 +41,8 @@
 
 1. 新增原則
 2. 選擇Deploy Applications with Content
-3. 確定新增
+3. 確定provider有contentPath、createApp、iisApp、setAcl
+4. 確定新增
 ![](https://github.com/BryanYu/BryanArchitecture/blob/master/JenkinsSetUp/Jenkins-deploy07.jpg)
 ![](https://github.com/BryanYu/BryanArchitecture/blob/master/JenkinsSetUp/Jenkins-deploy08.jpg)
 將剛剛新增的IIS Manager User加入進來
