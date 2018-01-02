@@ -1,8 +1,8 @@
 # 環境：
-* Window Server 
+* Window Server 2016
 
 # 工具：
-* Jenkins
+* Jenkins 2.98
 
 # 步驟：
 * 加入帳號密碼
