@@ -1,5 +1,5 @@
 # 環境：
-* Window Server 2016
+* Windows Server 2016
 
 # 工具：
 * Jenkins 2.98
