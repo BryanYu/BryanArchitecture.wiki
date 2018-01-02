@@ -1,5 +1,5 @@
 # 環境：
-* Window Server 
+* Window Server 2016
 
 # 工具：
 * Nuget.exe
